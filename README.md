@@ -42,7 +42,7 @@
 
 辣条云拥有专为 iPhone / iPad 打造的**原生 iOS 客户端**，不是套壳浏览器，不是第三方通用工具，是专门为辣条云服务定制的 App。
 
-**👉 iOS 下载地址：[https://testflight.apple.com/join/u7DhzhS9](https://testflight.apple.com/join/u7DhzhS9)**
+**👉 iOS 下载地址：**👉 iOS 下载地址：[[https://testflight.apple.com/join/u7DhzhS9](https://testflight.apple.com/join/u7DhzhS](https://apps.apple.com/us/app/%E8%BE%A3%E6%9D%A1%E5%8A%A0%E9%80%9F-vpn%E5%8D%8E%E4%BA%BA%E4%B8%93%E5%B1%9E%E5%8A%A0%E9%80%9F%E5%99%A8/id6758868781)9)**
 
 - 一键连接，打开即用
 - 自动选择最快节点
@@ -113,7 +113,7 @@ Google Workspace · Notion · Figma · Slack · Zoom
 访问 [https://latiaodi.com](https://latiaodi.com)，邮箱注册，30 秒完成。
 
 **第二步：下载客户端**
-- iPhone / iPad 用户：[TestFlight 下载](https://testflight.apple.com/join/u7DhzhS9)
+- iPhone / iPad 用户：(https://apps.apple.com/us/app/%E8%BE%A3%E6%9D%A1%E5%8A%A0%E9%80%9F-vpn%E5%8D%8E%E4%BA%BA%E4%B8%93%E5%B1%9E%E5%8A%A0%E9%80%9F%E5%99%A8/id6758868781))
 - 其他设备：在官网获取订阅链接，导入客户端
 
 **第三步：一键连接**
@@ -140,7 +140,7 @@ A: Hysteria2 基于 UDP/QUIC 协议，相比 TCP 类协议（SSR/V2Ray），在�
 ## 联系我们
 
 - 🌐 官网：[https://latiaodi.com](https://latiaodi.com)
-- 📱 iOS App：[TestFlight 下载](https://testflight.apple.com/join/u7DhzhS9)
+- 📱 iOS App：[TestFlight 下载]([https://testflight.apple.com/join/u7DhzhS9](https://apps.apple.com/us/app/%E8%BE%A3%E6%9D%A1%E5%8A%A0%E9%80%9F-vpn%E5%8D%8E%E4%BA%BA%E4%B8%93%E5%B1%9E%E5%8A%A0%E9%80%9F%E5%99%A8/id6758868781))
 
 ---
 
